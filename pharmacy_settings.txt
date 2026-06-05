@@ -1,0 +1,2 @@
+last_weekly_popup=2026-05-24
+last_backup_reminder=2026-06-04
